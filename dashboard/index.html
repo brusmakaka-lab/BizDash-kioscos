@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BizDash | Login</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body class="auth">
+  <main class="auth-card">
+    <div class="brand">
+      <div class="logo">BD</div>
+      <div>
+        <h1>BizDash</h1>
+        <p class="muted">Web App de gestión (kioscos)</p>
+      </div>
+    </div>
+
+    <form id="loginForm" class="form">
+      <label>Email
+        <input name="email" type="email" placeholder="admin@demo.com" required />
+      </label>
+
+      <label>Contraseña
+        <input name="password" type="password" placeholder="admin123" required />
+      </label>
+
+      <button class="btn primary" type="submit">Entrar</button>
+
+      <div class="hint">
+        <b>Demo</b><br/>
+        Admin: <b>admin@demo.com</b> / <b>admin123</b><br/>
+        Cliente: <b>cliente@demo.com</b> / <b>cliente123</b>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/core/store.js"></script>
+  <script src="js/core/auth.js"></script>
+</body>
+</html>
